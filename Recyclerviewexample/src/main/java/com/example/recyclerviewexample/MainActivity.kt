@@ -28,7 +28,6 @@ class MainActivity : AppCompatActivity(), MenuAdapter.OnClickListener {
             insets
         }
         setupMenuItems(this)
-
         //get the recycler view
         val recyclerView: RecyclerView=findViewById(R.id.mRecyclerView)
 
