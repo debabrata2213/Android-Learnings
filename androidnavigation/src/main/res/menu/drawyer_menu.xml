@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group >
+        <item android:title="Home"
+            android:icon="@drawable/outline_airplay_24"
+            android:id="@+id/firstFragment"/>
+        <item
+            android:id="@+id/secondFragment"
+            android:icon="@drawable/outline_ads_click_24"
+            android:title="Second Fragment" />
+        <item
+            android:id="@+id/thirdFragment"
+            android:icon="@drawable/outline_blur_on_24"
+            android:title="Third Fragment" />
+        <item
+            android:id="@+id/fragmentA"
+            android:icon="@drawable/m3_split_button_chevron_avd"
+            android:title="Custom_Obj_Pass" />
+    </group>
+</menu>

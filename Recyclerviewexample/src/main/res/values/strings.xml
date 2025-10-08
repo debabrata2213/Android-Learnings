@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string-array name="icon_names">
+        <item>Home</item>
+        <item>Profile</item>
+        <item>Settings</item>
+        <item>Notifications</item>
+        <item>Messages</item>
+        <item>Favorites</item>
+        <item>Search</item>
+        <item>Help</item>
+        <item>About</item>
+        <item>Logout</item>
+    </string-array>
+</resources>
